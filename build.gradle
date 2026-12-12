@@ -1,3 +1,18 @@
-plugins {
-    id 'com.android.application' version '8.2.2' apply false
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.example.morpheyoutubestatusbar'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.example.morpheyoutubestatusbar'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    compileOnly 'de.robv.android.xposed:api:82'
 }
